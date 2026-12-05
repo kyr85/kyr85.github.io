@@ -1,0 +1,14 @@
+<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>апа — Кыргызча карточкалар</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../s.css"></head><body><main style="--c:#C4532E">
+<div class="band"><span>ҮЙ-БҮЛӨ</span><span>1/60</span></div>
+<button class="pic" onclick="play('s',null)" aria-label="апа"><img class="pic" src="../../i/01.jpg" alt="апа"></button>
+<div class="word">апа</div>
+<div class="btns"><button onclick="play('s',this)">▶ Сөз</button><button class="alt" onclick="play('f',this)">▶ Сүйлөм</button></div>
+<audio id="s" src="../../a/01s.mp3" preload="auto"></audio><audio id="f" src="../../a/01f.mp3" preload="auto"></audio>
+<p class="ph">Бул — апа.<br>Апам мени жакшы көрөт.</p>
+<div class="hint"><b>Для родителя:</b> «апа» — мама. Спросите: «Апа кайда?» (Где мама?) — пусть ребёнок покажет на вас.</div>
+<nav><span></span><a href="../../">Бардык карточкалар</a><a href="../02/">2 →</a></nav>
+</main><script>
+var cur=null;function play(id,b){document.querySelectorAll('audio').forEach(function(a){a.pause();a.currentTime=0});document.querySelectorAll('.btns button').forEach(function(x){x.classList.remove('on')});var a=document.getElementById(id);a.play();if(b){b.classList.add('on');a.onended=function(){b.classList.remove('on')}}}
+</script></body></html>

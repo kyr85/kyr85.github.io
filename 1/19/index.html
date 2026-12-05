@@ -1,0 +1,14 @@
+<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>сүт — Кыргызча карточкалар</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../s.css"></head><body><main style="--c:#B9822A">
+<div class="band"><span>ҮЙ ЖАНА ДАСТОРКОН</span><span>19/60</span></div>
+<button class="pic" onclick="play('s',null)" aria-label="сүт"><img class="pic" src="../../i/19.jpg" alt="сүт"></button>
+<div class="word">сүт</div>
+<div class="btns"><button onclick="play('s',this)">▶ Сөз</button><button class="alt" onclick="play('f',this)">▶ Сүйлөм</button></div>
+<audio id="s" src="../../a/19s.mp3" preload="auto"></audio><audio id="f" src="../../a/19f.mp3" preload="auto"></audio>
+<p class="ph">Бул — сүт.<br>Мен сүт ичем.</p>
+<div class="hint"><b>Для родителя:</b> «сүт» — молоко. «ичем» — пью. Спросите: «Сүт ичесиңби?» (Будешь молоко?)</div>
+<nav><a href="../18/">← 18</a><a href="../../">Бардык карточкалар</a><a href="../20/">20 →</a></nav>
+</main><script>
+var cur=null;function play(id,b){document.querySelectorAll('audio').forEach(function(a){a.pause();a.currentTime=0});document.querySelectorAll('.btns button').forEach(function(x){x.classList.remove('on')});var a=document.getElementById(id);a.play();if(b){b.classList.add('on');a.onended=function(){b.classList.remove('on')}}}
+</script></body></html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>уй — Кыргызча карточкалар</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../s.css"></head><body><main style="--c:#3F7FA6">
+<div class="band"><span>ЖАНЫБАРЛАР ЖАНА АЙЫЛ</span><span>34/60</span></div>
+<button class="pic" onclick="play('s',null)" aria-label="уй"><img class="pic" src="../../i/34.jpg" alt="уй"></button>
+<div class="word">уй</div>
+<div class="btns"><button onclick="play('s',this)">▶ Сөз</button><button class="alt" onclick="play('f',this)">▶ Сүйлөм</button></div>
+<audio id="s" src="../../a/34s.mp3" preload="auto"></audio><audio id="f" src="../../a/34f.mp3" preload="auto"></audio>
+<p class="ph">Бул — уй.<br>Уй «мөө» дейт.</p>
+<div class="hint"><b>Для родителя:</b> «уй» — корова. Не путайте с «үй» — дом!</div>
+<nav><a href="../33/">← 33</a><a href="../../">Бардык карточкалар</a><a href="../35/">35 →</a></nav>
+</main><script>
+var cur=null;function play(id,b){document.querySelectorAll('audio').forEach(function(a){a.pause();a.currentTime=0});document.querySelectorAll('.btns button').forEach(function(x){x.classList.remove('on')});var a=document.getElementById(id);a.play();if(b){b.classList.add('on');a.onended=function(){b.classList.remove('on')}}}
+</script></body></html>

@@ -1,0 +1,14 @@
+<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>эчки — Кыргызча карточкалар</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../s.css"></head><body><main style="--c:#3F7FA6">
+<div class="band"><span>ЖАНЫБАРЛАР ЖАНА АЙЫЛ</span><span>38/60</span></div>
+<button class="pic" onclick="play('s',null)" aria-label="эчки"><img class="pic" src="../../i/38.jpg" alt="эчки"></button>
+<div class="word">эчки</div>
+<div class="btns"><button onclick="play('s',this)">▶ Сөз</button><button class="alt" onclick="play('f',this)">▶ Сүйлөм</button></div>
+<audio id="s" src="../../a/38s.mp3" preload="auto"></audio><audio id="f" src="../../a/38f.mp3" preload="auto"></audio>
+<p class="ph">Бул — эчки.<br>Эчкинин сакалы бар.</p>
+<div class="hint"><b>Для родителя:</b> «эчки» — коза. «сакал» — борода.</div>
+<nav><a href="../37/">← 37</a><a href="../../">Бардык карточкалар</a><a href="../39/">39 →</a></nav>
+</main><script>
+var cur=null;function play(id,b){document.querySelectorAll('audio').forEach(function(a){a.pause();a.currentTime=0});document.querySelectorAll('.btns button').forEach(function(x){x.classList.remove('on')});var a=document.getElementById(id);a.play();if(b){b.classList.add('on');a.onended=function(){b.classList.remove('on')}}}
+</script></body></html>
